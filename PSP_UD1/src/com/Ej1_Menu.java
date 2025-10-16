@@ -62,7 +62,7 @@ public class Ej1_Menu {
 
         } while (opcion != 6);
 
-        sc.close()
+        sc.close();
 
     }
 }
